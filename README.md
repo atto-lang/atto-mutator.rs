@@ -27,3 +27,7 @@ Run the tests with `cargo test --locked`.
 This is a comparison mutation harness. Source mutation, compiler execution and span attribution are future work.
 
 This project covers the scope proposed under `atto-mutation.rs`.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
