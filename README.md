@@ -1,15 +1,33 @@
-# atto-mutator.rs
+# Measure boundary mutation coverage
 
-Mutation testing and assertion quality analysis for Atto programs.
+For a strict less-than predicate, evaluate three mutants against supplied test inputs. A mutant is killed if at least one input distinguishes it from the original.
 
-## First milestone
+## Input
 
-Identify a surviving mutation and report the affected source span.
+Begin with `lt INTEGER` and provide one or more `case INTEGER` lines.
 
-## Related proposals
+## Run
+
+```sh
+cargo run --locked < examples/input.txt
+```
+
+Expected stdout:
+
+```text
+le survived
+ge killed
+false killed
+```
+
+Run the tests with `cargo test --locked`.
+
+## Current scope
+
+This is a comparison mutation harness. Source mutation, compiler execution and span attribution are future work.
 
 This project covers the scope proposed under `atto-mutation.rs`.
 
-## Status
+## Input limits
 
-This repository currently documents the proposed scope.
+Standard input is limited to 1 MiB.
