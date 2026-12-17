@@ -91,7 +91,7 @@ mod tests {
     #[test]
     fn example() {
         assert_eq!(
-            run(include_str!("../examples/input.txt"), &[]).unwrap(),
+            run(include_str!("../../examples/input.txt"), &[]).unwrap(),
             "le survived\nge killed\nfalse killed\n"
         );
     }
